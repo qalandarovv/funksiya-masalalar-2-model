@@ -1,0 +1,1 @@
+# funksiya-masalalar-2-model
